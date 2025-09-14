@@ -1,0 +1,14 @@
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\bin\Debug\net6.0\1_calculadora_de_edad.exe
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\bin\Debug\net6.0\1_calculadora_de_edad.deps.json
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\bin\Debug\net6.0\1_calculadora_de_edad.runtimeconfig.json
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\bin\Debug\net6.0\1_calculadora_de_edad.dll
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\bin\Debug\net6.0\1_calculadora_de_edad.pdb
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.AssemblyInfoInputs.cache
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.AssemblyInfo.cs
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.csproj.CoreCompileInputs.cache
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.dll
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\refint\1_calculadora_de_edad.dll
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.pdb
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\1_calculadora_de_edad.genruntimeconfig.cache
+C:\Users\Abdi\Documents\GitHub\Tarea-Gesti-n-de-Repositorios\1_calculadora_de_edad\obj\Debug\net6.0\ref\1_calculadora_de_edad.dll
